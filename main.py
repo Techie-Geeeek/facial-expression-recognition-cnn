@@ -66,28 +66,14 @@ data.Usage.value_counts()
 
 
 #check target labels
-emotion_map = {0: 'Angry', 1: 'Digust', 2: 'Fear', 3: 'Happy', 4: 'Sad', 5: 'Surprise', 6: 'Neutral'}
+emotion_map = {0: 'Angry', 1: 'Disgust', 2: 'Fear', 3: 'Happy', 4: 'Sad', 5: 'Surprise', 6: 'Neutral'}
 emotion_counts = data['emotion'].value_counts(sort=False).reset_index()
 emotion_counts.columns = ['emotion', 'number']
 emotion_counts['emotion'] = emotion_counts['emotion'].map(emotion_map)
 emotion_counts
 
 
-# In[20]:
 
-
-import seaborn as sns
-import matplotlib.pyplot as plt
- 
-# read a titanic.csv file
-# from seaborn library
-df = sns.load_dataset('titanic')
- 
-# class v / s fare barplot
-sns.barplot(x = 'class', y = 'fare', data = df)
- 
-# Show the plot
-plt.show()
 
 
 # In[11]:
@@ -423,7 +409,7 @@ plt.show()
 # In[35]:
 
 
-emotion_map = {0: 'Angry', 1: 'Digust', 2: 'Fear', 3: 'Happy', 4: 'Sad', 5: 'Surprise', 6: 'Neutral'}
+emotion_map = {0: 'Angry', 1: 'Disgust', 2: 'Fear', 3: 'Happy', 4: 'Sad', 5: 'Surprise', 6: 'Neutral'}
 
 def emotion_detection(df,emotion):
     for i,j in emotion_map.items():
